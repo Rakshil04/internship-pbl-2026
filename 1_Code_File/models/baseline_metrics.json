@@ -1,0 +1,37 @@
+{
+  "best_model": "Random Forest",
+  "best_f1_weighted": 0.9174,
+  "test_samples": 50,
+  "models": [
+    {
+      "model": "Random Forest",
+      "family": "Classical ML (Scikit-learn)",
+      "accuracy": 0.92,
+      "precision_weighted": 0.9389,
+      "recall_weighted": 0.92,
+      "f1_weighted": 0.9174,
+      "train_time_sec": 0.5,
+      "num_features": 44
+    },
+    {
+      "model": "SVM (RBF Kernel)",
+      "family": "Classical ML (Scikit-learn)",
+      "accuracy": 0.92,
+      "precision_weighted": 0.9425,
+      "recall_weighted": 0.92,
+      "f1_weighted": 0.9158,
+      "train_time_sec": 0.03,
+      "num_features": 44
+    },
+    {
+      "model": "Logistic Regression",
+      "family": "Classical ML (Scikit-learn)",
+      "accuracy": 0.9,
+      "precision_weighted": 0.9017,
+      "recall_weighted": 0.9,
+      "f1_weighted": 0.8996,
+      "train_time_sec": 0.05,
+      "num_features": 44
+    }
+  ]
+}

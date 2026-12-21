@@ -1,0 +1,5 @@
+model,family,accuracy,precision_weighted,recall_weighted,f1_weighted,train_time_sec,num_features
+Random Forest,Classical ML (Scikit-learn),0.92,0.9389,0.92,0.9174,0.5,44
+SVM (RBF Kernel),Classical ML (Scikit-learn),0.92,0.9425,0.92,0.9158,0.03,44
+Logistic Regression,Classical ML (Scikit-learn),0.9,0.9017,0.9,0.8996,0.05,44
+MobileNetV2 (Transfer Learning),Deep Learning (TensorFlow/Keras),0.94,0.96,0.94,0.936,216.12,76800

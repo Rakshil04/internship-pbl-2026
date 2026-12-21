@@ -1,0 +1,17 @@
+# Core Deep Learning & ML
+tensorflow>=2.20.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+
+# Data Processing & Image Handling
+numpy>=1.26.0
+pandas>=2.2.0
+Pillow>=10.3.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.22.0
+
+# Web Application
+streamlit>=1.38.0
